@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AZIZXON 67</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div id="loading-screen">
+
+<div class="loading-box">
+
+<h1 class="loading-title">
+SYSTEM LOADING
+</h1>
+
+<div class="terminal">
+
+<p>> Azizxon.exe</p>
+<p>> Initializing...</p>
+<p>> Loading 67 MODE...</p>
+
+</div>
+
+<div class="progress">
+
+<div class="progress-bar"></div>
+
+</div>
+
+<p class="percent">100%</p>
+
+</div>
+
+</div>
+
+<div id="particles"></div>
+
+<div id="numbers-bg"></div>
+
+<div class="container">
+
+<section class="hero">
+
+<h1 class="hero-title">
+
+AZIZXON
+
+</h1>
+
+<p class="hero-level">
+
+LEVEL 11
+
+</p>
+
+<p class="hero-status">
+
+STATUS : LEGEND
+
+</p>
+
+<p class="hero-mode">
+
+67 MODE ENABLED
+
+</p>
+
+<button id="startBtn">
+
+START
+
+</button>
+
+</section>
+
+<section class="meme-section">
+
+<h2>
+
+MEM 67
+
+</h2>
+
+<img
+src="images/meme67.jpg"
+id="memeImage"
+alt="67">
+
+<p>
+
+Нажми на мем 👆
+
+</p>
+
+</section>
+
+<section class="game-section">
+
+<h2>
+
+ПОЙМАЙ 67
+
+</h2>
+
+<p>
+
+Нажимай только на число 67
+
+</p>
+
+<div id="gameArea">
+
+</div>
+
+<div class="score">
+
+XP :
+<span id="xp">0</span>
+
+</div>
+
+</section>
+
+<section class="chest-section">
+
+<h2>
+
+СЕКРЕТНЫЙ СУНДУК
+
+</h2>
+
+<div id="chest">
+
+📦
+
+</div>
+
+<p id="chestText">
+
+Нажми, чтобы открыть
+
+</p>
+
+</section>
+
+<section class="danger-section">
+
+<button id="dangerBtn">
+
+🚫 НЕ НАЖИМАЙ 🚫
+
+</button>
+
+</section>
+
+<div id="notification">
+
+📩 67 хочет поговорить...
+
+</div>
+
+<section class="luck-section">
+
+<h2>
+
+ИСПЫТАЙ УДАЧУ
+
+</h2>
+
+<button id="luckBtn">
+
+🎲 ПОЛУЧИТЬ ПРИЗ
+
+</button>
+
+<p id="luckResult"></p>
+
+</section>
+
+<section class="run-section">
+
+<h2>
+
+ПОЙМАЙ МЕНЯ
+
+</h2>
+
+<button id="runBtn">
+
+😜
+
+</button>
+
+</section>
+
+<section class="rain-section">
+
+<h2>
+
+67 MODE
+
+</h2>
+
+<button id="rainBtn">
+
+АКТИВИРОВАТЬ 67
+
+</button>
+
+</section>
+
+<section class="leaderboard">
+
+<h2>
+
+ТАБЛИЦА РЕКОРДОВ
+
+</h2>
+
+<div class="leader">
+
+🥇 Азизхон
+
+</div>
+
+<div class="leader">
+
+🥈 Мем 67
+
+</div>
+
+<div class="leader">
+
+🥉 Остальные 😂
+
+</div>
+
+</section>
+
+<section class="meter">
+
+<h2>
+
+МЕМОМЕТР
+
+</h2>
+
+<div class="meter-bar">
+
+<div id="meterFill"></div>
+
+</div>
+
+<button id="meterBtn">
+
+ПРОВЕРИТЬ
+
+</button>
+
+</section>
+
+<section class="activate-section">
+
+<h2>
+
+АКТИВАЦИЯ 67
+
+</h2>
+
+<button id="activateBtn">
+
+⚡ АКТИВИРОВАТЬ
+
+</button>
+
+</section>
+
+<section class="secret-section">
+
+<h2>
+
+🔒 СЕКРЕТНЫЙ КОД
+
+</h2>
+
+<button id="secretBtn">
+
+ОТКРЫТЬ
+
+</button>
+
+</section>
+
+<div id="secretModal" class="hidden">
+
+<div class="secret-box">
+
+<h2>
+
+🤔 Проверка
+
+</h2>
+
+<p>
+
+Вы человек?<br>
+Введите код.
+
+</p>
+
+<input
+type="password"
+id="secretInput"
+maxlength="4"
+placeholder="••••"
+>
+
+<button id="checkCode">
+
+ПРОВЕРИТЬ
+
+</button>
+
+<p id="secretMessage"></p>
+
+</div>
+
+</div>
+
+<div id="blueScreen" class="hidden">
+
+<div class="blue-content">
+
+<h1>
+
+ERROR
+
+</h1>
+
+<h2>
+
+67.EXE
+
+</h2>
+
+<p>
+
+HAS TAKEN CONTROL
+
+</p>
+
+</div>
+
+</div>
+
+<div id="hackerScreen" class="hidden">
+
+<div class="terminal-screen">
+
+<p>Connecting...</p>
+<p>Loading 67.exe...</p>
+<p>Installing...</p>
+<p>██████████ 100%</p>
+
+<h1>
+
+WELCOME TO 67 MODE
+
+</h1>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/confetti.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/game.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/secret.js"></script>
+<script src="js/hacker.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

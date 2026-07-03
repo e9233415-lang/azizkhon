@@ -1,0 +1,178 @@
+@keyframes glow{
+
+0%{
+text-shadow:
+0 0 10px #39FF14,
+0 0 20px #39FF14;
+}
+
+50%{
+text-shadow:
+0 0 30px #39FF14,
+0 0 60px #39FF14,
+0 0 100px #39FF14;
+}
+
+100%{
+text-shadow:
+0 0 10px #39FF14,
+0 0 20px #39FF14;
+}
+
+}
+
+.hero-title{
+animation:glow 2s infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+#memeImage{
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes shake{
+
+0%{transform:translateX(0);}
+10%{transform:translateX(-8px);}
+20%{transform:translateX(8px);}
+30%{transform:translateX(-8px);}
+40%{transform:translateX(8px);}
+50%{transform:translateX(-5px);}
+60%{transform:translateX(5px);}
+70%{transform:translateX(-3px);}
+80%{transform:translateX(3px);}
+90%{transform:translateX(-2px);}
+100%{transform:translateX(0);}
+
+}
+
+.shake{
+animation:shake .5s;
+}
+
+@keyframes popup{
+
+from{
+opacity:0;
+transform:scale(.7);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+.secret-box{
+animation:popup .4s;
+}
+
+@keyframes fall67{
+
+0%{
+transform:translateY(-120px) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(120vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+.number67{
+position:fixed;
+top:-100px;
+font-family:'Orbitron',sans-serif;
+font-weight:900;
+font-size:34px;
+color:#FFD600;
+pointer-events:none;
+z-index:9998;
+animation:fall67 linear forwards;
+text-shadow:
+0 0 10px #FFD600,
+0 0 25px #FFD600;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+#startBtn,
+#dangerBtn,
+#activateBtn,
+#rainBtn,
+#luckBtn,
+#secretBtn,
+#meterBtn{
+animation:pulse 2s infinite;
+}
+
+@keyframes slideUp{
+
+from{
+transform:translate(-50%,120px);
+opacity:0;
+}
+
+to{
+transform:translate(-50%,0);
+opacity:1;
+}
+
+}
+
+.showNotification{
+animation:slideUp .5s forwards;
+}
+
+@keyframes blink{
+
+0%{
+opacity:1;
+}
+
+50%{
+opacity:.2;
+}
+
+100%{
+opacity:1;
+}
+
+}
+
+.loading-title,
+.hero-mode{
+animation:blink 1.5s infinite;
+}

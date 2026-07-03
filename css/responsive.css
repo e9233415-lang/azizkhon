@@ -1,0 +1,135 @@
+@media (max-width:900px){
+
+.hero-title{
+font-size:70px;
+}
+
+h2{
+font-size:32px;
+}
+
+.terminal-screen h1{
+font-size:42px;
+}
+
+.blue-content h1{
+font-size:60px;
+}
+
+#memeImage{
+width:280px;
+}
+
+}
+
+@media (max-width:600px){
+
+.container{
+padding:20px 15px 80px;
+}
+
+.hero{
+min-height:90vh;
+}
+
+.hero-title{
+font-size:48px;
+letter-spacing:2px;
+}
+
+.hero-level,
+.hero-status,
+.hero-mode{
+font-size:18px;
+}
+
+h2{
+font-size:26px;
+}
+
+p{
+font-size:16px;
+}
+
+#startBtn,
+#dangerBtn,
+#activateBtn,
+#rainBtn,
+#luckBtn,
+#meterBtn,
+#secretBtn{
+width:100%;
+max-width:320px;
+padding:16px;
+font-size:18px;
+}
+
+#memeImage{
+width:100%;
+max-width:300px;
+}
+
+#gameArea{
+height:300px;
+}
+
+#chest{
+width:130px;
+height:130px;
+font-size:70px;
+}
+
+.leader{
+font-size:20px;
+padding:16px;
+}
+
+.secret-box{
+padding:25px 18px;
+}
+
+.secret-box input{
+font-size:20px;
+}
+
+.loading-title{
+font-size:32px;
+}
+
+.terminal{
+padding:18px;
+}
+
+.terminal p{
+font-size:15px;
+}
+
+.blue-content h1{
+font-size:42px;
+}
+
+.blue-content h2{
+font-size:28px;
+}
+
+.blue-content p{
+font-size:18px;
+}
+
+.terminal-screen h1{
+font-size:30px;
+}
+
+.terminal-screen p{
+font-size:18px;
+}
+
+.number67{
+font-size:24px;
+}
+
+section{
+margin:90px 0;
+}
+
+}
